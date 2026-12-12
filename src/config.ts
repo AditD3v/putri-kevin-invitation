@@ -196,7 +196,7 @@ export const wedding = {
         volume: 0.7,
 
         // Mulai dari 00:08.
-        startAt: 8,
+        startAt: 0,
 
         loop: true,
     },
